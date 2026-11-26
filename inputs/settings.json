@@ -1,0 +1,30 @@
+{
+  "prepared_on": "2026-11-12",
+  "work": "Grieg, Vöglein, Op. 43 No. 4",
+  "mei": "Grieg_Little_bird_Op43_No4.mei",
+  "volume_filename": "imslp-28165-grieg-op43.pdf",
+  "excerpt_filename": "grieg-voglein.pdf",
+  "volume_pdf_pages": [
+    9,
+    10
+  ],
+  "printed_pages": [
+    "42",
+    "43"
+  ],
+  "pypdf_version": "6.10.0",
+  "dpi": 300,
+  "image_pixels": [
+    2717,
+    3496
+  ],
+  "page_ids": [
+    "grieg-voglein-p0001",
+    "grieg-voglein-p0002"
+  ],
+  "layout": [
+    "1 | 42 | 1-4, 5-9, 10-14, 15-17, 18-20",
+    "2 | 43 | 21-23, 24-26, 27-30, 31-35, 36-39"
+  ],
+  "source_ref": "src.imslp28165"
+}
